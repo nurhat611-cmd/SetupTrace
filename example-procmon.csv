@@ -1,0 +1,5 @@
+"Time of Day","Process Name","PID","Operation","Path","Result","Detail"
+"21:09:49.9010000","demo-setup.exe","6400","CreateFile","C:\ExampleApp\settings.json","SUCCESS","OpenResult: Created"
+"21:09:50.0290000","demo-setup.exe","6400","WriteFile","C:\ExampleApp\settings.json","SUCCESS","Offset: 0, Length: 44"
+"21:09:51.1980000","demo-setup.exe","6400","RegSetValue","HKCU\Software\ExampleApp\FirstRun","SUCCESS","Type: REG_DWORD, Data: 1"
+"21:09:52.3030000","demo-setup.exe","6400","CreateFile","C:\Program Files\ExampleApp\protected.dll","ACCESS DENIED","Desired Access: Generic Write"
